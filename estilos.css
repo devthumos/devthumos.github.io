@@ -1,0 +1,74 @@
+/* Estilos gerais para todo o corpo da página */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding-top: 60px;
+    background-color: #f4f4f4;
+}
+
+/* Estilo do cabeçalho fixo */
+header {
+    background-color: #333;
+    color: white;
+    padding: 10px 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Estilo para a área de navegação dentro do cabeçalho */
+nav {
+    text-align: center;
+}
+
+/* Estilo dos links do menu */
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    margin: 0 10px;
+}
+
+/* Efeito simples ao passar o mouse sobre os links do menu */
+nav a:hover {
+    background-color: #555;
+    border-radius: 5px;
+}
+
+/* Estilo para todas as seções do site */
+section {
+    scroll-margin-top: 70px;
+    padding: 40px;
+    margin: 0 auto;
+    max-width: 800px;
+    background-color: white;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+/* Estilos para os elementos do formulário de contato */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+input, textarea {
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button {
+    background-color: #333;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #555;
+}
